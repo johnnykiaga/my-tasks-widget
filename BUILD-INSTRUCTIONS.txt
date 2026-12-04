@@ -1,0 +1,46 @@
+================================================
+  My Tasks - How to create the Windows .exe
+================================================
+
+REQUIREMENTS
+------------
+1. Windows 10 or 11
+2. Node.js LTS  (https://nodejs.org)
+   - During install, leave "Add to PATH" checked
+
+
+OPTION A - Easiest (double-click)
+---------------------------------
+1. Unzip this folder if needed
+2. Double-click  BUILD.bat
+3. Wait for it to finish (first run downloads Electron ~100MB)
+4. Open the "dist" folder
+5. Run:  My Tasks-1.0.0-portable.exe
+
+
+OPTION B - Command line
+-----------------------
+1. Open Command Prompt or PowerShell
+2. cd into this folder
+3. Run:
+
+     npm install
+     npm run dist:portable
+
+4. Find the exe in:
+
+     dist\My Tasks-1.0.0-portable.exe
+
+
+OTHER BUILD OPTIONS
+-------------------
+  npm run dist:win       -> installer (.exe) + portable
+  npm start              -> run without packaging (dev)
+
+
+NOTES
+-----
+- Portable exe needs no installation - just double-click
+- Your data stays on your PC (localStorage / userData)
+- Antivirus may scan the new exe the first time; that is normal
+- Build only needs to be done once (or after you change code)
